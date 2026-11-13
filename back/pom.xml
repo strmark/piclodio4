@@ -3,7 +3,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.4</version>
+        <version>4.1.2</version>
         <relativePath/>
     </parent>
     <groupId>nl.oradev</groupId>
@@ -17,7 +17,7 @@
         <dependency.version>3.11.0</dependency.version>
         <h2.version>2.5.252</h2.version>
         <snake.version>2.7</snake.version>
-        <swagger.version>3.1.1</swagger.version>
+        <swagger.version>3.2.0</swagger.version>
         <sonar.version>5.8.0.7211</sonar.version>
         <sonar.projectKey>strmark_piclodio4</sonar.projectKey>
         <sonar.organization>strmark</sonar.organization>
